@@ -26,7 +26,7 @@ An AI production studio that takes a video from idea to a finished, upload-ready
 - Runs with free providers out of the box; optional paid AI providers show a cost estimate before every run
 - **Stack:** Python, FFmpeg, React dashboard, Docker
 
-### 🗣️ Video Face Clone Studio — free and open source
+### 🗣️ AI Talking Photo — free and open source
 Upload one face photo and a voice clip; the face speaks the audio with natural lip-sync, expressions and head movement.
 **[Live page →](https://shoaibriazdev.github.io/ai-talking-photo/)** · **[Code on GitHub →](https://github.com/shoaibriazdev/ai-talking-photo)**
 
