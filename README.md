@@ -4,7 +4,9 @@
 
 I work with **Next.js, React, TypeScript, Prisma, PostgreSQL, Stripe, WordPress (PHP) and Python**.
 
-> **Free and open source:** [AI YouTube Automation](https://github.com/shoaibriazdev/ai-youtube-automation) — download it and generate complete YouTube videos with AI.
+> **Free and open source:**
+> - [AI YouTube Automation](https://github.com/shoaibriazdev/ai-youtube-automation) — generate complete YouTube videos with AI.
+> - [Video Face Clone Studio](https://shoaibriazdev.github.io/video-face-clone-studio/) — turn a photo and a voice clip into a talking video (English / Urdu).
 >
 > The source code for the other products below is kept in private repositories.
 > If you want a demo, a licence, or a custom build, contact me:
@@ -23,6 +25,14 @@ An AI production studio that takes a video from idea to a finished, upload-ready
 - Uploads to YouTube only after you review and approve the video (private by default)
 - Runs with free providers out of the box; optional paid AI providers show a cost estimate before every run
 - **Stack:** Python, FFmpeg, React dashboard, Docker
+
+### 🗣️ Video Face Clone Studio — free and open source
+Upload one face photo and a voice clip; the face speaks the audio with natural lip-sync, expressions and head movement.
+**[Live page →](https://shoaibriazdev.github.io/video-face-clone-studio/)** · **[Code on GitHub →](https://github.com/shoaibriazdev/video-face-clone-studio)**
+
+- English / Roman Urdu web UI, mic recording, 6 scene presets for shops and creators
+- Long videos (10+ minutes), one-click RunPod setup, demo mode without a GPU
+- **Stack:** Python, Gradio, FFmpeg; AI engine: LongCat-Video-Avatar by Meituan (MIT)
 
 ### 👥 HR Recruitment Management System
 A recruitment portal that runs inside WordPress and replaces spreadsheet-based hiring trackers.
@@ -85,10 +95,6 @@ Issues I picked up in other people's projects. The code is public.
 | --- | --- | --- |
 | [wp-content-io/external-repositories](https://github.com/wp-content-io/external-repositories) — WordPress plugin for third-party update servers | Fixed PHP warnings when an update server leaves out `version` or `download_link` ([issue #9](https://github.com/wp-content-io/external-repositories/issues/9)) | [#14](https://github.com/wp-content-io/external-repositories/pull/14) — in review |
 | [dmae97/omk](https://github.com/dmae97/omk) — multi-agent AI coding CLI | Added eight unit tests for `findGitPaths`, covering regular checkouts and linked worktrees ([issue #397](https://github.com/dmae97/omk/issues/397)) | [#400](https://github.com/dmae97/omk/pull/400) — ✅ merged, credited in the [1.5.14 release notes](https://github.com/dmae97/omk/discussions/426) |
-
-## Guides
-
-- **[LongCat-Video guide](https://shoaibriazdev.github.io/LongCat-Video/)** — how to install and run Meituan's open-source 13.6B AI video model: text-to-video, image-to-video, long video and avatar video. Unofficial guide; LongCat-Video is © Meituan (MIT).
 
 ---
 
