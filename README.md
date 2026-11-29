@@ -86,6 +86,10 @@ Issues I picked up in other people's projects. The code is public.
 | [wp-content-io/external-repositories](https://github.com/wp-content-io/external-repositories) — WordPress plugin for third-party update servers | Fixed PHP warnings when an update server leaves out `version` or `download_link` ([issue #9](https://github.com/wp-content-io/external-repositories/issues/9)) | [#14](https://github.com/wp-content-io/external-repositories/pull/14) — in review |
 | [dmae97/omk](https://github.com/dmae97/omk) — multi-agent AI coding CLI | Added eight unit tests for `findGitPaths`, covering regular checkouts and linked worktrees ([issue #397](https://github.com/dmae97/omk/issues/397)) | [#400](https://github.com/dmae97/omk/pull/400) — ✅ merged, credited in the [1.5.14 release notes](https://github.com/dmae97/omk/discussions/426) |
 
+## Guides
+
+- **[LongCat-Video guide](https://shoaibriazdev.github.io/LongCat-Video/)** — how to install and run Meituan's open-source 13.6B AI video model: text-to-video, image-to-video, long video and avatar video. Unofficial guide; LongCat-Video is © Meituan (MIT).
+
 ---
 
 ## Services
