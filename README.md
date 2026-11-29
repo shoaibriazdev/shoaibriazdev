@@ -6,7 +6,7 @@ I work with **Next.js, React, TypeScript, Prisma, PostgreSQL, Stripe, WordPress 
 
 > **Free and open source:**
 > - [AI YouTube Automation](https://github.com/shoaibriazdev/ai-youtube-automation) — generate complete YouTube videos with AI.
-> - [Video Face Clone Studio](https://shoaibriazdev.github.io/video-face-clone-studio/) — turn a photo and a voice clip into a talking video (English / Urdu).
+> - [AI Talking Photo](https://shoaibriazdev.github.io/ai-talking-photo/) — turn a photo and a voice clip into a talking video (English / Urdu).
 >
 > The source code for the other products below is kept in private repositories.
 > If you want a demo, a licence, or a custom build, contact me:
@@ -28,7 +28,7 @@ An AI production studio that takes a video from idea to a finished, upload-ready
 
 ### 🗣️ Video Face Clone Studio — free and open source
 Upload one face photo and a voice clip; the face speaks the audio with natural lip-sync, expressions and head movement.
-**[Live page →](https://shoaibriazdev.github.io/video-face-clone-studio/)** · **[Code on GitHub →](https://github.com/shoaibriazdev/video-face-clone-studio)**
+**[Live page →](https://shoaibriazdev.github.io/ai-talking-photo/)** · **[Code on GitHub →](https://github.com/shoaibriazdev/ai-talking-photo)**
 
 - English / Roman Urdu web UI, mic recording, 6 scene presets for shops and creators
 - Long videos (10+ minutes), one-click RunPod setup, demo mode without a GPU
